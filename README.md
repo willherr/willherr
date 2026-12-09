@@ -2,7 +2,7 @@
 
 I'm the Technical Lead & AI-Native Engineer at FreedomDev, where most of what I build is closed source client work, so it won't show up here. Day to day that means directing AI agents (Claude Code, MCP-based tooling) through real production engineering rather than writing every line by hand.
 
-What I can show is what I build on the side: small, focused indie apps under will-i-am.dev, starting with 10-Key Calculator, a paper tape adding machine for accountants.
+What I can show is what I build on the side under will-i-am.dev: small, focused apps like [Cassandra's Cookbook](https://cookbook.will-i-am.dev/?utm_source=github&utm_medium=referral&utm_campaign=willherr&utm_content=readme-cookbook) and 10-Key Calculator, a paper tape adding machine for accountants, plus websites for small businesses and apps built in partnership with people who have an idea.
 
 - [10-key-architecture](https://github.com/willherr/10-key-architecture): how 10-Key Calculator actually gets built, real CI, redacted architecture, and the safety nets that make it shippable.
 - [claude-code-toolkit](https://github.com/willherr/claude-code-toolkit): the Claude Code skills behind that workflow, in daily use.
